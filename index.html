@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anniversary Kedua Kita ❤️</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            /* Gradient background for a romantic feel */
+            background: linear-gradient(to bottom right, #fbcfe8, #d8b4fe); /* Soft pink to light purple */
+        }
+        /* Custom class for a subtle animation on the message */
+        .fade-in-up {
+            animation: fadeInUp 1s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .bucin-button {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .bucin-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4">
+    <div class="bg-white bg-opacity-80 backdrop-filter backdrop-blur-lg rounded-2xl shadow-2xl p-8 md:p-12 lg:p-16 max-w-2xl w-full text-center border-4 border-white border-opacity-60 transform transition-all duration-500 hover:scale-105">
+        <!-- Header Section -->
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-pink-700 mb-4 drop-shadow-lg">
+            Selamat Hari Jadi ke-2, Cintaku! 🎉
+        </h1>
+        <p class="text-lg md:text-xl text-gray-700 mb-8 leading-relaxed">
+            Tak terasa, dua tahun sudah kita melukis cerita indah bersama. Setiap detik bersamamu adalah anugerah terindah.
+        </p>
+
+        <hr class="border-t-2 border-pink-300 my-8">
+
+        <!-- Photo Section (Placeholder) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+            <div class="bg-pink-100 rounded-xl p-4 shadow-md transform transition-transform hover:scale-105">
+                <img src="https://filescatbox.moe/e4forh.webp=Foto+Kita+1" alt="canntiik tidaa?" class="w-full h-48 object-cover rounded-lg mb-3 shadow-sm">
+                <p class="text-gray-600 italic">Cantik Bingiitt🤭</p>
+            </div>
+            <div class="bg-purple-100 rounded-xl p-4 shadow-md transform transition-transform hover:scale-105">
+                <img src="https://files.catbox.moe/jvpxsn.webp=Foto+Kita+2" alt="fotoo kitaa kalaa itu" class="w-full h-48 object-cover rounded-lg mb-3 shadow-sm">
+                <p class="text-gray-600 italic">Teruslah beramaku untuk menerangi hidup ku.</p>
+            </div>
+        </div>
+
+        <!-- Special Message Section -->
+        <button id="showMessageBtn" class="bucin-button bg-pink-600 hover:bg-pink-700 text-white font-bold py-3 px-8 rounded-full text-xl md:text-2xl shadow-lg focus:outline-none focus:ring-4 focus:ring-pink-300 mb-6">
+            Klik untuk Pesan Spesial! ❤️
+        </button>
+
+        <div id="specialMessage" class="hidden bg-purple-50 p-6 rounded-xl shadow-inner border border-purple-200 text-gray-800 text-base md:text-lg italic leading-relaxed fade-in-up">
+            <p>
+                Sayangku, dua tahun ini adalah perjalanan yang luar biasa. Terima kasih telah menjadi pasangan yang hebat, dan segalanya bagiku. Kamu adalah bintang yang menerangi setiap hariku, dan pelukanmu adalah tempat paling aman di dunia. Aku berjanji untuk selalu mencintaimu, mendukungmu, dan membuat setiap hari kita lebih berarti. Mari terus ciptakan kenangan indah bersama, sampai maut memisahkan! Aku cinta kamu lebih dari kata-kata bisa ungkapkan.
+            </p>
+            <p class="mt-4 font-semibold">Selalu dan Selamanya</p>
+            <p class="font-bold text-pink-700 text-xl">Iky</p>
+        </div>
+
+        <hr class="border-t-2 border-pink-300 my-8">
+
+        <!-- Footer Section -->
+        <p class="text-sm text-gray-500 mt-8">
+            Rzy 22 agustus 2025
+        </p>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const showMessageBtn = document.getElementById('showMessageBtn');
+            const specialMessage = document.getElementById('specialMessage');
+
+            showMessageBtn.addEventListener('click', function() {
+                // Toggle the visibility of the message
+                if (specialMessage.classList.contains('hidden')) {
+                    specialMessage.classList.remove('hidden');
+                    specialMessage.classList.add('fade-in-up'); // Add animation class
+                    showMessageBtn.textContent = 'Lihat yaaa😇'; // Change button text
+                } else {
+                    specialMessage.classList.add('hidden');
+                    specialMessage.classList.remove('fade-in-up');
+                    showMessageBtn.textContent = 'Klik untuk Pesan Spesial! ❤️';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
